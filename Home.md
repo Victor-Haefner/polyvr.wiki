@@ -2,11 +2,8 @@ Welcome to PolyVR!
 
 
 News
-
 Features
-
 Installation
-
 Documentation
 
 

@@ -1,4 +1,13 @@
-Welcome to the polyvr wiki!
+Welcome to PolyVR!
+
+
+News
+
+Features
+
+Installation
+
+Documentation
 
 
 for now, some docs can be found here:

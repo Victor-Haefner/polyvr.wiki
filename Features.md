@@ -4,8 +4,8 @@ PolyVR is a virtual reality scene authoring system.
 * Python scripting
 * HTML, CSS, JS scripting and integrated web server
 * GLSL scripting
-* interactive VR hardware configuration
-* interactive scene editing
+* interactive VR hardware configuration with GUI
+* interactive scene editing with GUI
 * CEF - websites on textures
 * Bullet - physics engine
 

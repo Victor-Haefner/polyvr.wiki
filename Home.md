@@ -2,4 +2,4 @@ Welcome to PolyVR!
 
 * [Features](Features)
 * [Installation](Installation)
-* [Documentation](Documentation)
+* [https://github.com/Victor-Haefner/polyvr/wiki/Documentation](Documentation)

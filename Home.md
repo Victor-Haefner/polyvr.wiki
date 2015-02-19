@@ -1,10 +1,9 @@
 Welcome to PolyVR!
 
-
-News
-Features
-Installation
-Documentation
+* News
+* Features
+* Installation
+* Documentation
 
 
 for now, some docs can be found here:

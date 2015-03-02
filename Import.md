@@ -2,6 +2,14 @@
 
 ## COLLADA, VRML, OBJ, 3DS
 
+To import files go to the scenegraph tab, right click on an object > Add > File. This will append the imported data to the selected object.
+
+To import files from a script:
+
+`import VR`
+`obj = VR.loadGeometry('path/to/myfile.dae')`
+`root.addChild(obj)`
+
 PolyVR supports the import of static meshes with colors and textures.
 * no kinematics
 * no animations

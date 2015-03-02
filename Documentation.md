@@ -3,6 +3,7 @@ Documentation:
 * [New scene](https://github.com/Victor-Haefner/polyvr/wiki/Scenes)
 * [User interface](https://github.com/Victor-Haefner/polyvr/wiki/GUI)
 * [Scenegraph](https://github.com/Victor-Haefner/polyvr/wiki/Scenegraph)
+* [Import](https://github.com/Victor-Haefner/polyvr/wiki/Import)
 * [Scripting](https://github.com/Victor-Haefner/polyvr/wiki/Scripting)
 
 External documentation:

@@ -6,9 +6,9 @@ To import files go to the scenegraph tab, right click on an object > Add > File.
 
 To import files from a script:
 
-`import VR`
-`obj = VR.loadGeometry('path/to/myfile.dae')`
-`root.addChild(obj)`
+    import VR
+    obj = VR.loadGeometry('path/to/myfile.dae')
+    root.addChild(obj)
 
 PolyVR supports the import of static meshes with colors and textures.
 * no kinematics

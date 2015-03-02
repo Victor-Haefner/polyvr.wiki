@@ -21,7 +21,7 @@ PolyVR supports the import of static meshes with colors and textures.
 
   This means that the .dae file contains non ascii charachters, they can be identified by running in console:
 
-` grep --color='auto' -P -n "[\x80-\xFF]" path/to/myFile.dae `
+    grep --color='auto' -P -n "[\x80-\xFF]" path/to/myFile.dae
   
 
 * Some tools like Blender (z up) have a different coordinate system as PolyVR (OpenGL convention, y up). Change the orientation of the imported node accordingly.

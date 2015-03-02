@@ -1,5 +1,5 @@
-* Stand alone
-* Distributed visualisation
-* VRPN
-* DTrack
-* Haptic devices
+* [Stand alone](https://github.com/Victor-Haefner/polyvr/wiki/Standalone)
+* [Distributed visualisation](https://github.com/Victor-Haefner/polyvr/wiki/Clustering)
+* [VRPN](https://github.com/Victor-Haefner/polyvr/wiki/VRPN)
+* [DTrack](https://github.com/Victor-Haefner/polyvr/wiki/DTrack)
+* [Haptic devices](https://github.com/Victor-Haefner/polyvr/wiki/Haptics)

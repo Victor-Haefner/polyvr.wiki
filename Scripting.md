@@ -3,8 +3,20 @@ Scripting is the way to add logic, interaction and animations to the virtual sce
     import VR
     print VR.getVersion()
 
+## System and custom modules
 Scripts are written in python, this allows to import any module installed on your system. This also allows to import your own python modules. The path to place your modules is the folder where your project lies. If you want to add more paths you can do this in an init script:
 
     import sys
     sys.path.append("my/module/path")
 
+## Trigger
+Scripts can be triggered by pressing the button with the gears. This is only meant for testing! 
+The trigger types are: 
+
+    on_scene_load
+    timeout
+    device
+
+## Arguments
+
+## Built-in modules 

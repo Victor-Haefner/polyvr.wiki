@@ -1,6 +1,5 @@
 * [Stand alone](https://github.com/Victor-Haefner/polyvr/wiki/Standalone)
 * [Mobile devices](https://github.com/Victor-Haefner/polyvr/wiki/Mobiles)
 * [Distributed visualisation](https://github.com/Victor-Haefner/polyvr/wiki/Clustering)
-* [VRPN](https://github.com/Victor-Haefner/polyvr/wiki/VRPN)
-* [DTrack](https://github.com/Victor-Haefner/polyvr/wiki/DTrack)
+* [Tracking](https://github.com/Victor-Haefner/polyvr/wiki/Tracking)
 * [Haptic devices](https://github.com/Victor-Haefner/polyvr/wiki/Haptics)

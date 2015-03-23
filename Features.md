@@ -10,6 +10,5 @@ PolyVR is a virtual reality scene authoring system.
 * Bullet - physics engine
 
 Hardware
-
 * Deploy on cluster environments
 * Tracking and VR devices using VRPN or DTrack(ART)

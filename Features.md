@@ -9,4 +9,7 @@ PolyVR is a virtual reality scene authoring system.
 * CEF - websites on textures
 * Bullet - physics engine
 
-and many more
+Hardware
+
+* Deploy on cluster environments
+* Tracking and VR devices using VRPN or DTrack(ART)

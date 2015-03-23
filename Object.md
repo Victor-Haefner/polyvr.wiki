@@ -9,3 +9,7 @@ The functionality can be clustered as follows:
     * getChildren( bool recursive, bool filter_by_type)
     * destroy()
     * find( str )
+
+* Naming
+    * setName( str )
+    * getName()

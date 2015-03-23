@@ -1,4 +1,4 @@
-The standalone hardware setup is valid for:
+The standalone hardware setup is a:
 * Desktop environment
 * 3D TV
 * Multiple displays, but all on one grafics card

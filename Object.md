@@ -6,7 +6,7 @@ The functionality can be clustered as follows:
     * remChild( obj )
     * getParent()
     * getChild( i )
-    * getChildren( bool recursive, bool filter_by_type)
+    * getChildren( bool recursive, str by_type_filter)
     * destroy()
     * find( str )
 

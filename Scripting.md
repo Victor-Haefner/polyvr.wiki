@@ -20,7 +20,7 @@ The trigger types are:
 * on_device
     * Triggers the script when receiving a signal from a device
     * set the device to listen to
-    * set the key and key state to listen to, setting the ky to -1 makes the script trigger for any key.
+    * set the key and key state to listen to, setting the key to -1 makes the script trigger for any key.
 
 ## Arguments
 

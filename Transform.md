@@ -6,9 +6,9 @@ Different ways to define the transformation:
 0) OpenGL Matrix
 
     setMatrix( 
-    [a,d,g,x
-     b,e,h,y
-     c,f,j,z
+    [a,d,g,x,
+     b,e,h,y,
+     c,f,j,z,
      u,v,w,n] )
 
 1) From, dir, up

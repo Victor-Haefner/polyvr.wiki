@@ -4,6 +4,7 @@ Most scenegraph objects inherit from 'Transform'.
 Different ways to define the transformation:
 
 0) OpenGL Matrix
+
     setMatrix( 
     [a,d,g,x
      b,e,h,y

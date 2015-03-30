@@ -8,7 +8,7 @@ Different ways to define the transformation:
     [a,d,g,x
      b,e,h,y
      c,f,j,z
-     u,v,w,n] )`
+     u,v,w,n] )
 
 1) From, dir, up
 * `setFrom( [x,y,z] )`

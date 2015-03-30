@@ -16,7 +16,8 @@ The trigger types are:
 * on_scene_load
     * Triggers the script right after the scene loaded
 * on_timeout
-    * Triggers the script each X ms, X must be passed as parameter
+    * Triggers the script each X ms (max once per frame), X must be passed as parameter
+    * Set parameter to 0 to trigger each frame
 * on_device
     * Triggers the script when receiving a signal from a device
     * set the device to listen to

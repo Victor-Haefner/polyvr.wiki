@@ -4,7 +4,11 @@ Most scenegraph objects inherit from 'Transform'.
 Different ways to define the transformation:
 
 0) OpenGL Matrix
-`setMatrix( [a,b,c,u,d,e,f,v,g,h,j,w,x,y,z,n] )`
+`setMatrix( 
+[a,d,g,x
+ b,e,h,y
+ c,f,j,z
+ u,v,w,n] )`
 
 1) From, dir, up
 * `setFrom( [x,y,z] )`

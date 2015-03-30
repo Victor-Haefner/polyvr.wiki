@@ -13,9 +13,14 @@ Scripts are written in python, this allows to import any module installed on you
 Scripts can be triggered by pressing the button with the gears. This is only meant for testing! 
 The trigger types are: 
 
-    on_scene_load
-    timeout
-    device
+* on_scene_load
+    * Triggers the script right after the scene loaded
+* on_timeout
+    * Triggers the script each X ms, X must be passed as parameter
+* on_device
+    * Triggers the script when receiving a signal from a device
+    * set the device to listen to
+    * set the key and key state to listen to, setting the ky to -1 makes the script trigger for any key.
 
 ## Arguments
 

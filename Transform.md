@@ -22,3 +22,8 @@ Different ways to define the transformation:
 2) From, at, up
 * `setAt( [x,y,z] )`
     * set the point in space where the object looks at
+
+Using setDir()/setAt() switches the internal state of the transform to dir/at.
+This changes the behaviour of the transform when changing the position.
+When in dir mode, the orientation does not change when changing the position.
+When in at mode, the orientation changes to allways look at the at point in space.

@@ -1,4 +1,7 @@
-Documentation:
+
+# Documentation:
+
+## Core
 * [Hardware configuration](https://github.com/Victor-Haefner/polyvr/wiki/Hardware)
 * [New scene](https://github.com/Victor-Haefner/polyvr/wiki/Scenes)
 * [User interface](https://github.com/Victor-Haefner/polyvr/wiki/GUI)
@@ -6,6 +9,9 @@ Documentation:
 * [Import](https://github.com/Victor-Haefner/polyvr/wiki/Import)
 * [Scripting](https://github.com/Victor-Haefner/polyvr/wiki/Scripting)
 
-External documentation:
+## Tools
+* [VR.Menu](https://github.com/Victor-Haefner/polyvr/wiki/VRMenu)
+
+# External documentation:
 * [PolyVR manual](https://docs.google.com/presentation/d/14kcnWVmdHrHagDRvN4sPf12eQuOxSzXrje3MuWR0ta4/edit)
 * [Blender tutorial](https://docs.google.com/presentation/d/1k2LNwaVAqO5BQJyhLSbzHcmWKa43PDEZMrwhYwW9zGk/edit)

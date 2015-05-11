@@ -6,7 +6,8 @@
 * [Import](https://github.com/Victor-Haefner/polyvr/wiki/Import)
 * [Scripting](https://github.com/Victor-Haefner/polyvr/wiki/Scripting)
 
-## Tools
+## Built-in modules
+### Tools
 * [VR.Menu](https://github.com/Victor-Haefner/polyvr/wiki/VRMenu)
 
 ## External documentation:

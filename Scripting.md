@@ -16,7 +16,7 @@ Scripts are written in python, this allows to import any module installed on you
     mymod.test()
     
 this code starts the test function defined in mymod.py in the folder my/module/path/myMod.
-For this to work, an empty file names __init__.py has to be placed in my/module/path/myMod.
+For this to work, an empty file names \__init\__.py has to be placed in my/module/path/myMod.
 
 ## Trigger
 Scripts can be triggered by pressing the button with the gears. This is only meant for testing! 

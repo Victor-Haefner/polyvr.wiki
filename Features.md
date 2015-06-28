@@ -12,3 +12,6 @@ PolyVR is a virtual reality scene authoring system.
 Hardware
 * Deploy on cluster environments
 * Tracking and VR devices using VRPN or DTrack(ART)
+
+Interfaces
+* [ROS Jade](ROS)

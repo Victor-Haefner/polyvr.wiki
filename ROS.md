@@ -10,4 +10,6 @@ This is an atempt to use the ROS Jade ubuntu packages and python bindings to set
     rosdep update
     echo "source /opt/ros/jade/setup.bash" >> ~/.bashrc
     source ~/.bashrc
+
+### Python service and client [tutorial](http://wiki.ros.org/ROS/Tutorials/WritingServiceClient%28python%29)
     

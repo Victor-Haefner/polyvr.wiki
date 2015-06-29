@@ -27,13 +27,23 @@ This is an atempt to use the ROS Jade ubuntu packages and python bindings to set
 
 ### Usefull commands
 Start a master
+
     roscore
+
 Listen to topic
+
     rostopic echo /my/topic
+
 make a dump of the network traffic
+
     rosbag record -a
+
 play back the network dump (open a master in another console)
+
     rosbag play 2015-06-29-16-40-23.bag
+
 list all available topics
+
     rostopic list
+
     

@@ -13,3 +13,27 @@ This is an atempt to use the ROS Jade ubuntu packages and python bindings to set
 
 ### Python service and client [tutorial](http://wiki.ros.org/ROS/Tutorials/WritingServiceClient%28python%29)
     
+    import rospy
+    from sensor_msgs.msg import *
+
+    def callback(data):
+        print data
+        return
+
+    if __name__ == '__main__':
+        rospy.init_node('polyvr')
+        rospy.Subscriber('/my/topic', JointState, callback)
+        rospy.spin()
+
+## Usefull commands
+### Start a master
+    roscore
+###  Listen to topic
+    rostopic echo /my/topic
+### make a dump of the network traffic
+    rosbag record -a
+### play back the network dump (open a master in another console)
+    rosbag play 2015-06-29-16-40-23.bag
+### list all topics
+    rostopic list
+    

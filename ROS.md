@@ -25,15 +25,15 @@ This is an atempt to use the ROS Jade ubuntu packages and python bindings to set
         rospy.Subscriber('/my/topic', JointState, callback)
         rospy.spin()
 
-## Usefull commands
-### Start a master
+### Usefull commands
+Start a master
     roscore
-###  Listen to topic
+Listen to topic
     rostopic echo /my/topic
-### make a dump of the network traffic
+make a dump of the network traffic
     rosbag record -a
-### play back the network dump (open a master in another console)
+play back the network dump (open a master in another console)
     rosbag play 2015-06-29-16-40-23.bag
-### list all topics
+list all available topics
     rostopic list
     

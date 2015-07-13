@@ -3,3 +3,4 @@
 * [Distributed visualisation](https://github.com/Victor-Haefner/polyvr/wiki/Clustering)
 * [Tracking](https://github.com/Victor-Haefner/polyvr/wiki/Tracking)
 * [Haptic devices](https://github.com/Victor-Haefner/polyvr/wiki/Haptics)
+* [UDP communication](https://github.com/Victor-Haefner/polyvr/wiki/Udp)

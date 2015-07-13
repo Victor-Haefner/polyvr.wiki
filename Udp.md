@@ -11,7 +11,6 @@ Add the following script to PolyVR and trigger it with a timeout each 50 ms.
 
 	try:
 		data, addr = VR.udpsock.recvfrom(10)
-		#data = BitConverter.ToString(data)
 		print "received message:", float(data)
 	except:
 		pass

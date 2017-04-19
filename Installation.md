@@ -7,7 +7,7 @@ PolyVR runs on:
 
 * open a termial (Ctrl + Alt + t) and type each of the following lines:
 * `git clone https://github.com/Victor-Haefner/polyvr.git`
-*  cd polyvr && sudo ./install
+* `cd polyvr && sudo ./install`
 * now start codeblocks, open the PolyVR codeblocks project and compile it.
 
 # Installing on windows 10

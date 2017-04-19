@@ -15,7 +15,8 @@ now start codeblocks, open the PolyVR codeblocks project and compile it.
 
 # Installing on windows 10
 
-* activate dev mode
+* activate dev mode, open Settings > Update & Security > For Developers and activate the "Developer Mode".
+* download and install xming, https://sourceforge.net/projects/xming/
 
 # Other Ressources
 

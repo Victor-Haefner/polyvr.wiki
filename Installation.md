@@ -1,7 +1,7 @@
 PolyVR runs on:
 * Ubuntu 14.04
 * Ubuntu 16.04 (tested, recommended)
-* Windows 10 ( only Home and Professional )
+* Windows 10 ( only Home and Professional edition )
 
 # Installing on Ubuntu
 
@@ -14,7 +14,7 @@ open a termial (Ctrl + Alt + t) and enter the following lines:
 now start codeblocks, open the PolyVR codeblocks project and compile it.
 
 # Installing on windows 10
- ( only Home and Professional )
+ ( only Home and Professional edition )
 * install update windows update 1607 in Settings > Update & Security
 * activate dev mode, open Settings > Update & Security > For Developers and activate the "Developer Mode".
 * download and install xming, https://sourceforge.net/projects/xming/

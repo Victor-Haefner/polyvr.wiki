@@ -20,6 +20,7 @@ now start codeblocks, open the PolyVR codeblocks project and compile it.
 * download and install xming, https://sourceforge.net/projects/xming/
 * open Control Panel > Programs and click "Turn Windows Features On or Off", enable "Windows Subsystem for Linux (Beta)"
 * reboot windows
+* start bash and follow the steps above for Ubuntu
 
 # Other Ressources
 

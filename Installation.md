@@ -21,6 +21,7 @@ now start codeblocks, open the PolyVR codeblocks project and compile it.
 * open Control Panel > Programs and click "Turn Windows Features On or Off", enable "Windows Subsystem for Linux (Beta)"
 * reboot windows
 * start bash and follow the steps above for Ubuntu
+* to start any grafical user interface like codeblocks or polyvr you will have to start xming first, and then type in bash `export DISPLAY=:0.0`
 
 # Other Ressources
 

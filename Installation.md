@@ -23,6 +23,10 @@ now start codeblocks, open the PolyVR codeblocks project and compile it.
 * start bash and follow the steps above for Ubuntu
 * to start any grafical user interface like codeblocks or polyvr you will have to start xming first, and then type in bash `export DISPLAY=:0.0`
 
+**known issues**
+* CEF does not work! (website rendering to textures)
+* Sound does not work!
+
 # Other Ressources
 
 The PolyVR project consists of three repositories:

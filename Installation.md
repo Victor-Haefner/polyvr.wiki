@@ -29,6 +29,8 @@ now start codeblocks, open the PolyVR codeblocks project and compile it.
 
 # Other Ressources
 
+The following information is relevant for maintainers of the dependencies and packaging
+
 The PolyVR project consists of three repositories:
 
 * `https://github.com/Victor-Haefner/polyvr.git`

@@ -48,7 +48,7 @@ The last repository contains sources and scripts to build the dependencies.
 
 # Compiling natively on Windows 10 
 
-**Ongoing work**
+**Ongoing work**, this is not complete and will not yield a working installation
 
 - install VS community edition
 - install git bash for windows

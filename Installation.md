@@ -52,6 +52,6 @@ The last repository contains sources and scripts to build the dependencies.
 
 - install VS community edition
 - install git bash for windows
-- install cmake for windows
+- install cmake and make for windows
 - clone opensg git repository, make a build directory and compile it
 

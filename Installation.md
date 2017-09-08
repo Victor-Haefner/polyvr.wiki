@@ -50,11 +50,13 @@ The last repository contains sources and scripts to build the dependencies.
 
 **Ongoing work**, this is not complete and will not yield a working installation
 
-- install VS community edition
-- install git bash for windows
-- install cmake and make for windows
+- install VS community edition -> https://www.visualstudio.com/vs/community/
+- install git bash for windows -> https://git-scm.com/download/win
+- install cmake -> https://cmake.org/files/v3.9/cmake-3.9.2-win64-x64.msi
+- install make -> http://gnuwin32.sourceforge.net/downlinks/make.php
 
 ## Compile OpenSG
 - install boost libraries -> https://sourceforge.net/projects/boost/files/boost-binaries/1.65.1/boost_1_65_1-msvc-14.1-64.exe/download
+- 
 - clone opensg git repository, make a build directory
 

@@ -46,7 +46,9 @@ The second repository contains the binary packages of PolyVR dependencies.
 
 The last repository contains sources and scripts to build the dependencies.
 
-# Compiling natively on Windows 10 ( **Ongoing work** )
+# Compiling natively on Windows 10 
+
+**Ongoing work**
 
 - install VS community edition
 - install git bash for windows

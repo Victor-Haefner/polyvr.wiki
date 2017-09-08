@@ -1,3 +1,6 @@
+This page is about getting PolyVR and its dependencies up and running on your system.
+As no binary is currently provided this means installing the dependencies and compiling PolyVR from source.
+
 PolyVR runs on:
 * Ubuntu 14.04
 * Ubuntu 16.04 (tested, recommended)

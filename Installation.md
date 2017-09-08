@@ -42,6 +42,14 @@ The PolyVR project consists of three repositories:
 
 The first repository contains the source of PolyVR, without dependencies.
 
-The second repository contains the binary packages for PolyVR and its dependencies.
+The second repository contains the binary packages of PolyVR dependencies.
 
 The last repository contains sources and scripts to build the dependencies.
+
+# Compiling natively on Windows 10 ( **Ongoing work** )
+
+- install VS community edition
+- install git bash for windows
+- install cmake for windows
+
+

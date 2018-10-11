@@ -1,4 +1,4 @@
-This is an atempt to use the ROS Melodic ubuntu packages and python bindings to setup a ROS node in PolyVR and access information from another node via network.
+This page gathers commands and examples on how to setup and use ROS Melodic with PolyVR.
 
 ### ROS package installation under [Ubuntu](http://wiki.ros.org/jade/Installation/Ubuntu) 
 

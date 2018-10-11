@@ -1,8 +1,8 @@
 This is an atempt to use the ROS Melodic ubuntu packages and python bindings to setup a ROS node in PolyVR and access information from another node via network.
 
-### ROS packages under [Ubuntu](http://wiki.ros.org/jade/Installation/Ubuntu) 
+### ROS package installation under [Ubuntu](http://wiki.ros.org/jade/Installation/Ubuntu) 
 
-**Do NOT execute this in a script as sudo**
+**WARNING: You can put the following lines in a script, but Do NOT execute it as sudo!**
 
     sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
     sudo apt-key adv --keyserver hkp://pool.sks-keyservers.net --recv-key 0xB01FA116
@@ -13,19 +13,30 @@ This is an atempt to use the ROS Melodic ubuntu packages and python bindings to 
     echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc
     source ~/.bashrc
 
-### Python service and client [tutorial](http://wiki.ros.org/ROS/Tutorials/WritingServiceClient%28python%29)
-    
-    import rospy
-    from sensor_msgs.msg import *
+### PolyVR python [example](http://wiki.ros.org/ROS/Tutorials/WritingServiceClient%28python%29)
+You can use the following code in polyvr to subscribe to a ROS topic    
 
-    def callback(data):
-        print data
-        return
+	import VR, sys
+	# change path accordingly!
+	sys.path.append('/opt/ros/melodic/lib/python2.7/dist-packages')
+	import rospy, std_msgs
 
-    if __name__ == '__main__':
-        rospy.init_node('polyvr')
-        rospy.Subscriber('/my/topic', JointState, callback)
-        rospy.spin()
+	def callback(data):
+		print data
+		return
+	
+	rospy.init_node('polyvr')
+	
+	def initROS():
+		rospy.Subscriber('/listener', std_msgs.msg.String, callback)
+		rospy.spin()
+	
+	tID = VR.startThread(initROS)
+
+publish a topic
+* write in a terminal roscore
+* write in another terminal: rostopic pub /listener std_msgs/String "Hello, World"
+
 
 ### Web [example](http://wiki.ros.org/roslibjs/Tutorials/BasicRosFunctionality)
 

@@ -31,22 +31,6 @@ now start codeblocks, open the PolyVR codeblocks project and compile it.
 * CEF does not work! (website rendering to textures)
 * Sound does not work!
 
-# Other Ressources
-
-The following information is relevant for maintainers of the dependencies and packaging
-
-The PolyVR project consists of three repositories:
-
-* `https://github.com/Victor-Haefner/polyvr.git`
-* `https://github.com/Victor-Haefner/polyvr-depends.git`
-* `https://github.com/Victor-Haefner/polyvr-packaging.git`
-
-The first repository contains the source of PolyVR, without dependencies.
-
-The second repository contains the binary packages of PolyVR dependencies.
-
-The last repository contains sources and scripts to build the dependencies.
-
 # Compiling natively on Windows 10 
 
 **Ongoing work**, this is not complete and will not yield a working installation
@@ -62,3 +46,21 @@ The last repository contains sources and scripts to build the dependencies.
 
 ## Compile VRServer
 - run in gitbash the src/cluster/setup-win script
+
+
+
+# Other Ressources
+
+The following information is relevant for maintainers of the dependencies and packaging
+
+The PolyVR project consists of three repositories:
+
+* `https://github.com/Victor-Haefner/polyvr.git`
+* `https://github.com/Victor-Haefner/polyvr-depends.git`
+* `https://github.com/Victor-Haefner/polyvr-packaging.git`
+
+The first repository contains the source of PolyVR, without dependencies.
+
+The second repository contains the binary packages of PolyVR dependencies.
+
+The last repository contains sources and scripts to build the dependencies.

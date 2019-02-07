@@ -2,9 +2,10 @@ This page is about getting PolyVR and its dependencies up and running on your sy
 As no binary is currently provided this means installing the dependencies and compiling PolyVR from source.
 
 PolyVR runs on:
-* Ubuntu 14.04
-* Ubuntu 16.04 (tested, recommended)
+* Ubuntu 16.04
+* Ubuntu 18.04 (tested, recommended)
 * Windows 10 ( with ubuntu bash, thus **not** under Enterprise edition )
+* Windows 10 native (only OpenSG render slave)
 
 # Installing on Ubuntu
 

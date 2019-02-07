@@ -59,3 +59,5 @@ The last repository contains sources and scripts to build the dependencies.
 - install boost libraries -> https://sourceforge.net/projects/boost/files/boost-binaries/1.65.1/boost_1_65_1-msvc-14.1-64.exe/download
 - execute script -> https://github.com/Victor-Haefner/polyvr-packaging/blob/master/windows/setup_dependencies.sh
 
+## Compile VRServer
+- run in gitbash the src/cluster/setup-win script

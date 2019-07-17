@@ -46,6 +46,8 @@ now start codeblocks, open the PolyVR codeblocks project and compile it.
 - install boost libraries **under C:\boost** -> https://sourceforge.net/projects/boost/files/boost-binaries/1.65.1/boost_1_65_1-msvc-14.1-64.exe/download
 - execute script -> https://github.com/Victor-Haefner/polyvr-packaging/blob/master/windows/setup_dependencies.sh
 
+(ignore message : Unknown compiler version - please run the configure tests and report the results)
+
 ### Tested with:
 - Windows 10, Visual Studio Community 2017 Version 15.3.3
 - Visual C++ 2017 00369-60000-00001-AA605

@@ -37,7 +37,9 @@ now start codeblocks, open the PolyVR codeblocks project and compile it.
 
 - install VS community edition -> https://www.visualstudio.com/vs/community/
 - install git bash for windows -> https://git-scm.com/download/win
-- install cmake -> https://cmake.org/files/v3.9/cmake-3.9.2-win64-x64.msi
+- install cmake 
+-    VS 2017 -> https://cmake.org/files/v3.9/cmake-3.9.2-win64-x64.msi
+-    VS 2019 -> https://cmake.org/files/v3.15/cmake-3.15.0-win64-x64.msi
 - install make -> http://gnuwin32.sourceforge.net/downlinks/make.php
 
 ## Compile OpenSG

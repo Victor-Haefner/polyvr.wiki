@@ -43,7 +43,7 @@ now start codeblocks, open the PolyVR codeblocks project and compile it.
 - install make -> http://gnuwin32.sourceforge.net/downlinks/make.php
 
 ## Compile OpenSG
-- install boost libraries -> https://sourceforge.net/projects/boost/files/boost-binaries/1.65.1/boost_1_65_1-msvc-14.1-64.exe/download
+- install boost libraries **under /c/boost** -> https://sourceforge.net/projects/boost/files/boost-binaries/1.65.1/boost_1_65_1-msvc-14.1-64.exe/download
 - execute script -> https://github.com/Victor-Haefner/polyvr-packaging/blob/master/windows/setup_dependencies.sh
 
 ### Tested with:

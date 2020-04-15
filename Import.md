@@ -36,21 +36,22 @@ The imports are still quite slow, use the binary cache.
 
 Those are beeing worked on.
 
-## GIS Data, PDF, SHP, TIFF, HGT
-
-Geo Data import is supported through GDAL.
-
 ## Kinematics and Animations
 
 The support for importing kinematics and animations is still in development.
 The file formats that support those are Collada 1.5 as well as GLTF. So far only GLTF animation support has been added to PolyVR.
 
-## Photometric Data
+# GIS Data
+
+Geo Data import is supported through GDAL.
+For example PDF, SHP, TIFF, HGT.
+
+# Photometric Data
 
 It is possible to import IES files and use them with photometric light sources in PolyVR.
 Those are used for realistic light distributions of point light sources.
 
-## Tips
+# Tips
 * The import of COLLADA files may fail due to different reasons, look in the console to find out what went wrong:
 
   Input is not proper UTF-8, indicate encoding ! Bytes: ...

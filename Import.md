@@ -18,6 +18,15 @@ Those formats are well supported.
 
 The Obj import is not well supported, the material import does not work.
 
+## VTK
+
+There is some VTK support, but the current status is unclear.
+
+## Pointclouds, E57, XYZ
+
+Pointclouds come in many formats, PLY, XYZ, ...
+The most suited is E57, it is well supported in PolyVR. There is also a LOD system for huge pointclouds as well as a dedicated Pointcloud module.
+
 ## IFC, STEP
 
 Well supported through OpenCASCADE. Best suited for transfering CAD models.
@@ -27,10 +36,19 @@ The imports are still quite slow, use the binary cache.
 
 Those are beeing worked on.
 
+## GIS Data, PDF, SHP, TIFF, HGT
+
+Geo Data import is supported through GDAL.
+
 ## Kinematics and Animations
 
 The support for importing kinematics and animations is still in development.
 The file formats that support those are Collada 1.5 as well as GLTF. So far only GLTF animation support has been added to PolyVR.
+
+## Photometric Data
+
+It is possible to import IES files and use them with photometric light sources in PolyVR.
+Those are used for realistic light distributions of point light sources.
 
 ## Tips
 * The import of COLLADA files may fail due to different reasons, look in the console to find out what went wrong:

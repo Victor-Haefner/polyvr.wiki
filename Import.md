@@ -1,20 +1,38 @@
-# Mesh import
+# Geometry import
 
-## COLLADA, VRML, OBJ, 3DS
+PolyVR can function as a simple viewer. Just open the geometry file directly. This will create a default scene with trackball navigation and center the camera around the model.
 
-To import files go to the scenegraph tab, right click on an object > Add > File. This will append the imported data to the selected object.
+To test the import of a model go to the scenegraph tab, right click on the object to attach the model. Click on Add > File. Chose your model and press Ok.
 
-To import files from a script:
+Usually you will import models from a script:
 
     import VR
     obj = VR.loadGeometry('path/to/myfile.dae')
     root.addChild(obj)
 
-PolyVR supports the import of static meshes with colors and textures.
-* no kinematics
-* no animations
+## COLLADA, GLTF, VRML, 3DS, PLY, STL
 
-### Tips
+Those formats are well supported.
+
+## OBJ
+
+The Obj import is not well supported, the material import does not work.
+
+## IFC, STEP
+
+Well supported through OpenCASCADE. Best suited for transfering CAD models.
+The imports are still quite slow, use the binary cache.
+
+## DWG, DXF
+
+Those are beeing worked on.
+
+## Kinematics and Animations
+
+The support for importing kinematics and animations is still in development.
+The file formats that support those are Collada 1.5 as well as GLTF. So far only GLTF animation support has been added to PolyVR.
+
+## Tips
 * The import of COLLADA files may fail due to different reasons, look in the console to find out what went wrong:
 
   Input is not proper UTF-8, indicate encoding ! Bytes: ...

@@ -4,6 +4,9 @@ As no binary is currently provided this means installing the dependencies and co
 PolyVR runs on:
 * Ubuntu 16.04
 * Ubuntu 18.04 (tested, recommended)
+* Windows 10
+
+* DEPRECATED
 * Windows 10 ( with ubuntu bash, thus **not** under Enterprise edition )
 * Windows 10 native (only OpenSG render slave)
 
@@ -18,6 +21,12 @@ open a termial (Ctrl + Alt + t) and enter the following lines:
 now start codeblocks, open the PolyVR codeblocks project and compile it.
 
 # Installing on windows 10
+* install git for windows
+* open git bach and clone polyvr_packaging.git from github
+* run the script windows2/setup.sh ..this will take ages..
+* if everything compiled then go to folder repositories/polyvr and run start-win2.bat
+
+# Installing on windows 10 - DEPRECATED
  ( **not** Enterprise edition )
 * install update windows update 1607 in Settings > Update & Security
 * activate dev mode, open Settings > Update & Security > For Developers and activate the "Developer Mode".
@@ -31,7 +40,7 @@ now start codeblocks, open the PolyVR codeblocks project and compile it.
 * CEF does not work! (website rendering to textures)
 * Sound does not work!
 
-# Compiling natively on Windows 10 
+# Compiling natively on Windows 10 - DEPRECATED
 
 **Ongoing work**, this is not complete and will not yield a working installation
 

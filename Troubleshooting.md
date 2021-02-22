@@ -1,2 +1,3 @@
+Startup issues:
 
-* [X Display server](https://github.com/Victor-Haefner/polyvr/wiki/issuesXserver)
+* [X Display Server Error](https://github.com/Victor-Haefner/polyvr/wiki/issuesXserver)

@@ -26,6 +26,9 @@ To start the ssh server on boot:
 * search for the package name: 
 
 `Get-WindowsCapability -Online | ? name -like *OpenSSH.Server*`
+* Install the package with:
+
+`Add-WindowsCapability -Online PACKAGE-NAME`
 * You may get **"Add-WindowsCapability failed. Error code = 0x800f0950"**, this means the windows build is too old, below 17763.194
 * You may get **"Error with "Add-WindowsCapability". Error code: 0x8024002e"**, this is a WSUS problem
 * If installed successfully add to autostart:

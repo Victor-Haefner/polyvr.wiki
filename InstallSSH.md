@@ -2,7 +2,7 @@ On Ubuntu you can simply install a system package.
 
 On **Windows 10** we recommend OpenSSH via additional feature installation:
 
-# First way, via the GUI
+## First way, via the GUI
 
 * Go to Apps > Apps and Features > Manage Optional Features
 * Select 'Add a feature' and install 'OpenSSH Server'
@@ -20,7 +20,7 @@ To start the ssh server on boot:
 * sc config "sshd" start= auto
 * sc config "ssh-agent" start= auto
 
-# Second way, via powershell
+## Second way, via powershell
 (from [here](https://4sysops.com/archives/installing-openssh-on-windows-10-1803-and-higher-and-server-2019/))
 
 * Open a Powershell

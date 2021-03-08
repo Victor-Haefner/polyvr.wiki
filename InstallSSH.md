@@ -17,7 +17,8 @@ If it is not running type:
 * net start "OpenSSH SSH Server"
 
 To start the ssh server on boot:
-* sc config "OpenSSH SSH Server" start= auto
+* sc config "sshd" start= auto
+* sc config "ssh-agent" start= auto
 
 # Second way, via powershell
 (from [here](https://4sysops.com/archives/installing-openssh-on-windows-10-1803-and-higher-and-server-2019/))

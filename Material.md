@@ -1,6 +1,8 @@
-The appearence of virtual objects is defined by its geometry and a material.
-The material essentially defines the surface of a geometry.
-The basic attributes define the surface and lighting colors:
+The appearence of virtual objects, the appearance of the surface, is defined by its material and the lighting in the scene.
+The material is a set of parameters that define the way to represent the geometry surface.
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+T
+The basic colors are:
 
     setDiffuse( r,g,b )
     setAmbient( r,g,b )

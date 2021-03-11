@@ -1,4 +1,8 @@
 ### [Quickstart](https://github.com/Victor-Haefner/polyvr/wiki/Quickstart)
+* [Get familiar with the UI](PolyVR_UI)
+* [Check out the Examples](ExampleApps)
+* [Create your own scene](CreateScene)
+
 ### [Features](https://github.com/Victor-Haefner/polyvr/wiki/Features)
 
 ### [Installation](https://github.com/Victor-Haefner/polyvr/wiki/Installation)

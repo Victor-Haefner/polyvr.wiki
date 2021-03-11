@@ -4,6 +4,12 @@
 * [Create your own scene](CreateScene)
 
 ### [Features](https://github.com/Victor-Haefner/polyvr/wiki/Features)
+* [Rendering](Rendering)
+* [Authoring environment](Scripting)
+* [Advanced hardware configuration and deployment](Hardware)
+* [3D Model IO](ModelIO)
+* [Data interfaces](DataInterfaces)
+* [Interactive Simulations](Simulations)
 
 ### [Installation](https://github.com/Victor-Haefner/polyvr/wiki/Installation)
 * [Install on Ubuntu](InstallOnUbuntu)

@@ -1,1 +1,5 @@
-This is a test
+* [Quickstart](https://github.com/Victor-Haefner/polyvr/wiki/Quickstart)
+* [Features](https://github.com/Victor-Haefner/polyvr/wiki/Features)
+* [Installation](https://github.com/Victor-Haefner/polyvr/wiki/Installation)
+* [Documentation](https://github.com/Victor-Haefner/polyvr/wiki/Documentation)
+* [Troubleshooting](https://github.com/Victor-Haefner/polyvr/wiki/Troubleshooting)

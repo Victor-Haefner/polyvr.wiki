@@ -1,0 +1,2 @@
+To create an empty scene just click the first toolbar button, choose a place to save it and start authoring!
+Go to the Scene tab and then on Scripting, there you can start scripting you application logic in Python.

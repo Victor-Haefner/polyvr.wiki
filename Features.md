@@ -1,17 +1,10 @@
 PolyVR is a virtual reality scene authoring system.
+Its main benefit are the many data interfaces, VR capabilities, interactive simulations and much more.
+The modules and features are clustered as follows:
 
-* OpenGL rendered 3D Scenes
-* interactive scene editing with GUI
-* interactive VR hardware configuration with GUI
-* Python scripting
-* HTML, CSS, JS scripting and integrated web server
-* GLSL scripting
-* CEF - websites on textures
-* Bullet - physics engine
-
-Hardware
-* Deploy on cluster environments
-* Tracking and VR devices using VRPN or DTrack(ART)
-
-Interfaces
-* [ROS Jade](ROS)
+* [Rendering](Rendering)
+* [Authoring environment](Scripting)
+* [Advanced hardware configuration and deployment](Hardware)
+* [3D Model IO](ModelIO)
+* [Data interfaces](DataInterfaces)
+* [Interactive Simulations](Simulations)

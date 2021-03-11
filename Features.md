@@ -8,3 +8,6 @@ The modules and features are clustered as follows:
 * [3D Model IO](ModelIO)
 * [Data interfaces](DataInterfaces)
 * [Interactive Simulations](Simulations)
+
+### Miscellaneous Modules
+* [Interactive 2D UIs on textures](CEF)

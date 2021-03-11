@@ -3,6 +3,6 @@ First you should install it following the [Installation guide](https://github.co
 
 Here are the next steps after installation:
 
-[Get familiar with the UI](PolyVR_UI)
-[Check out the Examples](ExampleApps)
-[Create your own scene](CreateScene)
+* [Get familiar with the UI](PolyVR_UI)
+* [Check out the Examples](ExampleApps)
+* [Create your own scene](CreateScene)

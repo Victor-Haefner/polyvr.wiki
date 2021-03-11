@@ -18,6 +18,7 @@ The toolbar in the top left will allow you to
 * stats
 * fullscreen, does the same as F11 + F12
 
+## Left Panel
 The left panel top most notebook has three tabs:
 * the start panel contains launchers to start scenes. 
   * the favorites tab will list launchers to your scenes

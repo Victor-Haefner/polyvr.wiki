@@ -50,7 +50,7 @@ Add more objects to make your scene more complex
 To quickly add some color use:
 
 ```python
-    g.setColor('red')                            # this is a shortcut to add a new material with diffuse color.
+    g.setColor('red')                            # shortcut to add a new colored material.
 ```
 
 More advanced styling of the object surface is addressed in the [material](Material) guide

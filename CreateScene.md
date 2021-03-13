@@ -54,3 +54,37 @@ To quickly add some color use:
 ```
 
 More advanced styling of the object surface is addressed in the [material](Material) guide
+
+To enable a simple interaction with your object you can set it as pickable.
+This allows the user to drag and drop it with any pointing device (mouse or VR controller).
+
+```python
+    g.setPickable(True)
+```
+
+For more complex interactions with your scene take a look at [device triggered scripts](DeviceTrigger).
+Or you can add [animations](Animations) to your scene.
+
+Here follows a script that summarizes the above:
+
+```python
+def init():
+    import VR
+
+    if hasattr(VR, 'scene'): VR.scene.destroy()
+    VR.scene = VR.Object('scene', 'light')
+
+    def addObject(name, color, position):
+        g = VR.Geometry(name)                        # create a new geometry
+        VR.scene.addChild(g)                         # attach the geometry to the scene object
+        g.setPrimitive('Box 2 2 2 1 1 1')            # width, height, depth, subdivisions in x y z
+        g.setTransform(position, [0,0,-1], [0,1,0])   # position, direction (local -z), up (local y)
+
+        g.setPickable(True)
+        g.setColor(color)                            # shortcut to add a new colored material.
+        return g
+
+    addObject('box1', 'red', [-3,0,-3])
+    addObject('box2', 'green', [0,0,-3])
+    addObject('box3', 'blue', [3,0,-3])
+```

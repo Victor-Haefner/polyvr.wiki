@@ -20,7 +20,7 @@ To add or remove scripts use the small toolbar above the editor.
 Back to the initial script.
 The first line `import VR` is added to every new script, you can remove it if you want to.
 The VR module contains the python bindings to every feature of PolyVR.
-All available bindings are described in a documentation widget available through the toolbar ('?' icon).
+All available bindings are described in a documentation widget available through the toolbar (**'?' icon**).
 
 The other two lines are quite useful for every application.
 When executed, the last line creates an object called `scene`.

@@ -12,7 +12,7 @@
 * [Interactive Simulations](Simulations)
 
 ### [Installation](https://github.com/Victor-Haefner/polyvr/wiki/Installation)
-* [Install on Ubuntu](InstallOnUbuntu)
+* [Install on Ubuntu](Installation/InstallOnUbuntu)
 * [Install on Windows](InstallOnWindows)
 * [Package on Ubuntu](PackageOnUbuntu)
 * [Package on Windows](PackageOnWindows)

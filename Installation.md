@@ -1,3 +1,5 @@
+# Installation
+
 Here you will find instructions on how to install polyvr or how to package polyvr and its dependencies.
 We currently support Ubuntu and Windows, 64 bit.
 

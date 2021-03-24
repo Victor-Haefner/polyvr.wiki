@@ -46,5 +46,5 @@ setMagMinFilter( GL_NEAREST, GL_NEAREST_MIPMAP_NEAREST )  # Texturing uses no in
 
 ### QR Codes
 
-PolyVR can generate a QR code on texture, setQRCode( message )
+PolyVR can generate a QR code on texture, setQRCode( message, fg color, bg color, padding )
 

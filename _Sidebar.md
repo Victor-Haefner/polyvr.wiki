@@ -16,6 +16,7 @@
 * [Install on Windows](InstallOnWindows)
 * [Package on Ubuntu](PackageOnUbuntu)
 * [Package on Windows](PackageOnWindows)
+* [Run on HMD](HMD)
 * [Setup Ubuntu Slave](SetupSlaveUbuntu)
 * [Setup Windows Slave](SetupSlaveWindows)
 * [Configure Distributed Visualization System](ConfigureCluster)

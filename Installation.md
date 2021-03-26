@@ -9,6 +9,8 @@ We currently support Ubuntu and Windows, 64 bit.
 
 Now follow instructions on how to configure a high immersive virtual reality system, especially on distributed visualization systems.
 
+* [Run on HMD](HMD)
+
 * [Setup Ubuntu Slave](SetupSlaveUbuntu)
 * [Setup Windows Slave](SetupSlaveWindows)
 

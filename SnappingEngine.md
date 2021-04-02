@@ -1,10 +1,11 @@
 The Snapping Engine is a module that allows to introduce much more complex interaction in a virtual scene than just drag and drop.
 It extends drag and drop by applying custom snapping rules to the dragged object.
-This makes positioning objects easy and precise. Another important benefit is the snapping callback which allows the application to use a snap as a trigger, for example for configuration systems or production processes. 
+This makes positioning objects easy and precise. Another important benefit is the snapping callback which allows the application to use a snap as a trigger, for example for configuration systems or production processes.
+There is an snapping example, [snapping.pvr](Snapping-example).
 
+To setup the snapping do:
 
 ```
-def init():
 import VR
 
 if hasattr(VR, 'scene'): VR.scene.destroy()
@@ -12,7 +13,11 @@ VR.scene = VR.Object('scene', 'light')
 
 VR.snapping = VR.SnappingEngine()
 VR.snapping.enableGhosts(True)
+```
 
+Here is an example scene:
+
+```
 def addBlock(p, c):
 	box = VR.Geometry('block')
 	box.setPrimitive('Box 1 1 1 1 1 1')

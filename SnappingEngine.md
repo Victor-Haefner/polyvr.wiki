@@ -97,4 +97,3 @@ the fifth parameter is the snapping distance.
 the sixth parameter is a group ID, the rule applies to the snapping objects in the same group.
 
 the last parameter is optional and defines a local referential for the snapping rule.
-```

@@ -1,0 +1,3 @@
+The Snapping Engine is a module that allows to introduce much more complex interaction in a virtual scene than just drag and drop.
+It extends drag and drop by applying custom snapping rules to the dragged object.
+This makes positioning objects easy and precise. Another important benefit is the snapping callback which allows the application to use a snap as a trigger, for example for configuration systems or production processes. 

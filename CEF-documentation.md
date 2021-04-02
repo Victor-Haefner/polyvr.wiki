@@ -7,7 +7,7 @@ import VR
 
 s = VR.Sprite('site')
 s.webOpen('http://google.com', 1200, 1)
-VR.find('Headlight').addChild(s)
+VR.find('light').addChild(s)
 ```
 
 The first parameter is the URI to open. The second parameter is the texture resolution and the last parameter the aspect ratio of the sprite.

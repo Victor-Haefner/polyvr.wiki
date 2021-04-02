@@ -1,4 +1,4 @@
-The CEF module (Chromium Embedded Framework) allows to render websites to texture as well as handling pointer and keyboard signals.
+The CEF module (Chromium Embedded Framework) allows to render websites to texture as well as handling signals from point and click devices and keyboard input.
 This is useful to create 2D UIs, either for HUD elements or on a geometry as part of the virtual scene.
 
 The easiest method is to use a VR.Sprite as shown in the [Websockets.xml example](Websockets-example):

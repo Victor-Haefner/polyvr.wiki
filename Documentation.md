@@ -1,4 +1,4 @@
-## Core
+## Basics
 * [Hardware configuration](https://github.com/Victor-Haefner/polyvr/wiki/Hardware)
 * [New scene](https://github.com/Victor-Haefner/polyvr/wiki/Scenes)
 * [User interface](https://github.com/Victor-Haefner/polyvr/wiki/GUI)

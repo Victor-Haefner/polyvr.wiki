@@ -10,6 +10,8 @@ s.webOpen('http://google.com', 1200, 1)
 VR.find('Headlight').addChild(s)
 ```
 
+The first parameter is the URI to open. The second parameter is the texture resolution and the last parameter the aspect ratio of the sprite.
+
 The next step is to write your own UI as a website and open it on the sprite.
 Add a new script and name it 'site'. Then replace the google URL with:
 
@@ -48,4 +50,23 @@ Trigger: on_device
 Device: server1
 Key: -1
 State: Released
+```
+
+It may be necessary to use the CEF module directly to get more control during the CEF initialisation.
+```
+mat = VR.Material('UImat')
+mat.setLit(False)
+
+cef = VR.CEF()
+cef.setMaterial(mat)
+cef.open('http://localhost:5500/site')
+cef.setAspectRatio(1)
+
+keyboard = VR.find('keyboard')
+cef.addKeyboard(keyboard) # pass the keyboard device
+
+mouse = VR.find('mouse')
+cef.addMouse(mouse, geo, 0, 2, 3, 4) # CEF needs the geometry the site will be put on, it uses the texture coords for the mouse interaction
+
+geo.setMaterial(mat) # give the material to any geometry with texture coordinates
 ```

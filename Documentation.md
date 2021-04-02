@@ -6,9 +6,9 @@
 * [Import](https://github.com/Victor-Haefner/polyvr/wiki/Import)
 * [Scripting](https://github.com/Victor-Haefner/polyvr/wiki/Scripting)
 
-## Built-in modules
-### Tools
-* [VR.Menu](https://github.com/Victor-Haefner/polyvr/wiki/VRMenu)
+## Modules
+* [VR.Menu](VRMenu)
+* [VR.CEF](CEF documentation)
 
 ## External documentation:
 * [PolyVR manual](https://docs.google.com/presentation/d/14kcnWVmdHrHagDRvN4sPf12eQuOxSzXrje3MuWR0ta4/edit)

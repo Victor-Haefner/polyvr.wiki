@@ -10,4 +10,4 @@ The modules and features are clustered as follows:
 * [Interactive Simulations](Simulations)
 
 ### Miscellaneous Modules
-* [Interactive 2D UIs on textures](CEF)
+* [2D Widgets](CEF-feature)

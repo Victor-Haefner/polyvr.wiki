@@ -9,6 +9,7 @@
 ## Modules
 * [VR.Menu](VRMenu)
 * [VR.CEF](CEF-documentation)
+* [VR.SnappingEngine](SnappingEngine)
 
 ## External documentation:
 * [PolyVR manual](https://docs.google.com/presentation/d/14kcnWVmdHrHagDRvN4sPf12eQuOxSzXrje3MuWR0ta4/edit)

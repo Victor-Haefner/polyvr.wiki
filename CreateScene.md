@@ -64,6 +64,7 @@ This allows the user to drag and drop it with any pointing device (mouse or VR c
 
 For more complex interactions with your scene take a look at [device triggered scripts](DeviceTrigger).
 Or you can add [animations](Animations) to your scene.
+If you are new to Application Programming we recommend continuing with (the scenegraph)[SceneGraph]
 
 Here follows a script that summarizes the above:
 

@@ -2,6 +2,7 @@
 * [Get familiar with the UI](PolyVR_UI)
 * [Check out the Examples](ExampleApps)
 * [Create your own scene](CreateScene)
+* [Manage your Project with GIT](GIT_Versioning)
 
 ### [Features](https://github.com/Victor-Haefner/polyvr/wiki/Features)
 * [Rendering](Rendering)

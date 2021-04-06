@@ -5,11 +5,11 @@ Here a very shallow introduction to Git:
 
 `git clone https://github.com/Victor-Haefner/polyvr.git`
 
-  This will download the PolyVR repository.
+This will download the PolyVR repository.
 
 `git status`
 
-  The most important command! tells you what in what state your repo is, often gives hints on how to proceed.
+The most important command! tells you in what state your repo is, often gives hints on how to proceed.
 
 ```
 git pull

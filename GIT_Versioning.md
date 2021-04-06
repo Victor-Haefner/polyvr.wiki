@@ -3,21 +3,25 @@ On Windows we strongly recommend [Git for Windows](https://git-scm.com/downloads
 
 Here a very shallow introduction to Git:
 
-* git clone https://github.com/Victor-Haefner/polyvr.git
+`git clone https://github.com/Victor-Haefner/polyvr.git`
 
-This will download the PolyVR repository.
+  This will download the PolyVR repository.
 
-* git status
+`git status`
 
-The most important command! tells you what in what state your repo is, often gives hints on how to proceed.
+  The most important command! tells you what in what state your repo is, often gives hints on how to proceed.
 
-* git pull
-* git push
+```
+git pull
+git push
+```
 
 Pull the latest changes from server or push the latest to it.
 
-* git add .path.to.file
-* git commit -am"whatIDid"
+```
+git add .path.to.file
+git commit -am"whatIDid"
+```
 
 Git add tells git to track a file or folder
 Git commit creates a new commit, a version of your code.

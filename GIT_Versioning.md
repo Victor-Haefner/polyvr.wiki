@@ -3,11 +3,15 @@ On Windows we strongly recommend [Git for Windows](https://git-scm.com/downloads
 
 Here a very shallow introduction to Git:
 
-`git clone https://github.com/Victor-Haefner/polyvr.git`
+```
+git clone https://github.com/Victor-Haefner/polyvr.git
+```
 
 This will download the PolyVR repository.
 
-`git status`
+```
+git status
+```
 
 The most important command! tells you in what state your repo is, often gives hints on how to proceed.
 

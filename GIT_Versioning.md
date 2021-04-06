@@ -30,4 +30,4 @@ git commit -am"whatIDid"
 Git add tells git to track a file or folder
 Git commit creates a new commit, a version of your code.
 
-Use gitk to get a visualization of your repo, very useful to track down bugs.
+Use `gitk` to get a visualization of your repo, very useful to track down bugs.

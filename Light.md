@@ -1,4 +1,7 @@
 A light source is used to shade objects to try to reproduce realistic lightning in virtual scenes.
+Lights and shadows are important aspects of a immersive virtual scene.
+The problem is that they have to be modeled in the virtual world by hand, tuned and optimized.
+The results greatly depend on it.
 
 There are different light sources:
 - Point

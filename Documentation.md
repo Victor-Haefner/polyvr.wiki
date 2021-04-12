@@ -3,6 +3,12 @@
 * [New scene](https://github.com/Victor-Haefner/polyvr/wiki/Scenes)
 * [User interface](https://github.com/Victor-Haefner/polyvr/wiki/GUI)
 * [Scenegraph](https://github.com/Victor-Haefner/polyvr/wiki/Scenegraph)
+    * [Object](https://github.com/Victor-Haefner/polyvr/wiki/Object)
+    * [Transform](https://github.com/Victor-Haefner/polyvr/wiki/Transform)
+    * [Geometry](https://github.com/Victor-Haefner/polyvr/wiki/Geometry)
+    * [Camera](https://github.com/Victor-Haefner/polyvr/wiki/Camera)
+    * [Light](https://github.com/Victor-Haefner/polyvr/wiki/Light)
+    * [LOD](https://github.com/Victor-Haefner/polyvr/wiki/LOD)
 * [Import](https://github.com/Victor-Haefner/polyvr/wiki/Import)
 * [Scripting](https://github.com/Victor-Haefner/polyvr/wiki/Scripting)
 

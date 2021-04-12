@@ -1,5 +1,5 @@
 The geometry is the basic component of 3D scenes, it defines all visual information.
-The data is composed of multiple vector and integer lists, which are rendered by the graphics card on screen using a material description.
+The data is composed of multiple vector and integer lists, which are rendered by the graphics card on screen using a [Material](Material).
 A geometry inherits from the [Transform](Transform) module a position and orientation in space, the geometric data is thus interpreted in the local coordinate system of the geometry.
 
 ```

@@ -45,3 +45,37 @@ A bad geometry can result in artifacts or even crashes the application.
 - If not using separate indices the lengths of normals, colors or texture coordinates are the same as the length of the positions.
 - The length of Types and Lengths is the same.
 - The number of indices is equivalent to the sum of lengths times the number of vertices of the corresponding primitive. For example: for a mesh the Types and Lengths could be `[GL_TRIANGLE, GL_QUADS]` and `[100, 50]`, the length of Indices has to be `500 = 100*3 + 50*4`.
+
+
+### Creating Geometry
+
+Usually one imports models, but for more complex applications, dynamic content generation may be necessary.
+First there are the basic functions to set the data directly:
+
+```python
+geo.setPositions([...])
+geo.setNormals([...])
+geo.setColors([...])
+geo.setTexCoords([...], channel)
+
+geo.setTypes([...])
+geo.setLengths([...])
+geo.setIndices([...])
+```
+
+And here are utility functions to make the process easier and safer:
+
+```python
+geo.addVertex( pos, norm, col, tc)
+geo.addPoint( i )
+geo.addLine( i, j )
+geo.addTriangle( i, j, k )
+geo.addQuad( i, j, k, l )
+```
+
+It may be necessary to manipulate normals:
+
+```python
+geo.flipNormals()
+geo.updateNormals( doFaceNormals )
+```

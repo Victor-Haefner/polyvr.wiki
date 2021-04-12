@@ -42,7 +42,7 @@ To create your first object, create a geometry, define it as a box primitive and
     g.setTransform([0,0,0], [0,0,-1], [0,1,0])   # position, direction (local -z), up (local y)
 ```
 
-Every new object has to be attached to another node of the scene graph.
+Every new object has to be attached to another node of the [scenegraph](https://github.com/Victor-Haefner/polyvr/wiki/Scenegraph).
 A full list of available primitives and their parameters can be found in the documentation of `setPrimitive`.
 You can play around with the parameters and the object transformation.
 Add more objects to make your scene more complex
@@ -64,7 +64,7 @@ This allows the user to drag and drop it with any pointing device (mouse or VR c
 
 For more complex interactions with your scene take a look at [device triggered scripts](DeviceTrigger).
 Or you can add [animations](Animations) to your scene.
-If you are new to Application Programming we recommend continuing with [the scene-graph](SceneGraph).
+If you are new to Application Programming we recommend continuing with the basic concepts of a [scene-graph](https://github.com/Victor-Haefner/polyvr/wiki/Scenegraph), the core data structure of your virtual scene.
 
 Here follows a script that summarizes the above:
 

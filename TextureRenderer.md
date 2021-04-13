@@ -28,3 +28,23 @@ sprite.setFrom([1,0,-2])
 cam.addChild(sprite)
 sprite.setMaterial(tr.getMaterial())
 ```
+
+The texture can only be used on the graphics card. 
+To for example write the image to file it is necessary to enable readback:
+
+```python
+tr.setReadback(True)
+```
+
+Another feature is the streaming of the texture image over TCP.
+When started, it is possible to connect to the stream server to access the image.
+This can be tried out by opening in a Browser `localhost:5678`
+
+```python
+tr.setReadback(True)
+tr.startServer(5678)
+```
+
+This is useful for example when simulating virtual camera systems and using the video stream somewhere else, for example for AR and QR code tracking.
+
+

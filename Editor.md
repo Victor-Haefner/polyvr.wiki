@@ -7,7 +7,7 @@ The editor looks as follows:
 
 * Add new script.
 * Add new script from template library.
-* Add script section to help organize your code base.
+* Add script section to help organize your code base. To move a script below such a section use the group option.
 * Import a script from another PolyVR project file.
 * Remove a script.
 * Save the current script, will actually also compile the python code and saves the whole project.
@@ -20,10 +20,14 @@ The editor looks as follows:
 ## Options
 
 The script type can either be Python, HTML or GLSL.
-Python is the main scripting language, those script form the application logic.
-HTML allows to write websites, also with CSS and Javascript.
-Those are hosted by PolyVR.
-Using the [CEF module](CEF-documentation) allows to put them as interactive UIs on any 3D mesh as a texture.
+* Python is the main scripting language, those script form the application logic.
+* HTML allows to write websites, also with CSS and Javascript. Those are hosted by PolyVR. Using the [CEF module](CEF-documentation) allows to put them as interactive UIs on any 3D mesh as a texture.
+* GLSL allows to create shaders, small programs that run on the graphics card, usually used for advanced rendering effects.
+
+The group corresponds to the section the script is arranged under.
+Add sections using the toolbar as described above.
+
+The server option is deprecated, but should not be changed!
 
 ## Trigger
 Scripts can be triggered by pressing the button with the gears. This is only meant for testing! 

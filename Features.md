@@ -3,7 +3,7 @@ Its main benefit are the many data interfaces, VR capabilities, interactive simu
 The modules and features are clustered as follows:
 
 * [Rendering](Rendering)
-* [Authoring environment](Scripting)
+* [Authoring environment](Authoring)
 * [Advanced hardware configuration and deployment](Hardware)
 * [3D Model IO](ModelIO)
 * [Data interfaces](DataInterfaces)

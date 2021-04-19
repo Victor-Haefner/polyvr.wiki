@@ -6,7 +6,7 @@
 
 ### [Features](https://github.com/Victor-Haefner/polyvr/wiki/Features)
 * [Rendering](Rendering)
-* [Authoring environment](Scripting)
+* [Authoring environment](Authoring)
 * [Advanced hardware configuration and deployment](Hardware)
 * [3D Model IO](ModelIO)
 * [Data interfaces](DataInterfaces)

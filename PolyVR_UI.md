@@ -1,4 +1,5 @@
 This page is about the GUI of PolyVR, the sections, toolbars, etc..
+There is also a description of the [Editor](Editor).
 
 Here is how it should look like:
 

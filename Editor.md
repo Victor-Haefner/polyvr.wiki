@@ -17,6 +17,13 @@ The editor looks as follows:
 * Enable profiling of the scripts execution, displays execution times.
 * Pause the script execution globally, click again to resume.
 
+## Options
+
+The script type can either be Python, HTML or GLSL.
+Python is the main scripting language, those script form the application logic.
+HTML allows to write websites, also with CSS and Javascript.
+Those are hosted by PolyVR.
+Using the [CEF module](CEF-documentation) allows to put them as interactive UIs on any 3D mesh as a texture.
 
 ## Trigger
 Scripts can be triggered by pressing the button with the gears. This is only meant for testing! 
@@ -33,3 +40,8 @@ The trigger types are:
     * set the key and key state to listen to, setting the key to -1 makes the script trigger for any key.
 
 ## Arguments
+
+The first line of the script is dynamically generated.
+The name can be changed by renaming in the script list on the far left.
+To add parameters they have to be added to the list above.
+One can specify a type, but this is only useful when executing the script via the toolbar.

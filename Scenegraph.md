@@ -8,5 +8,6 @@ The basic node is the object node, it does not do much. The transform node acts 
         * [Camera](https://github.com/Victor-Haefner/polyvr/wiki/Camera)
         * [LightBeacon](https://github.com/Victor-Haefner/polyvr/wiki/LightBeacon)
     * [Light](https://github.com/Victor-Haefner/polyvr/wiki/Light)
+    * [Material](https://github.com/Victor-Haefner/polyvr/wiki/Material)
     * [LOD](https://github.com/Victor-Haefner/polyvr/wiki/LOD)
     * [Group](https://github.com/Victor-Haefner/polyvr/wiki/Group)

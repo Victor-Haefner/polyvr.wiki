@@ -60,6 +60,12 @@ The possible actions are: GL_KEEP, GL_ZERO, GL_REPLACE, GL_INCR, GL_INCR_WRAP, G
 
 Use `setSortKey` or add additional passes to control the order in witch the materials are rendered.
 
+### Shader
+
+Set shader parameters using `setShaderParameter(name, value)`.
+The value can be an integer, float, or 2D/3D/4D vector.
+Once a name has been associated with a type you will not be able to change it, so avoid inconsistent calls, using a name with different variable types.
+
 ### QR Codes
 
 PolyVR can generate a QR code on texture, setQRCode( message, fg color, bg color, padding )

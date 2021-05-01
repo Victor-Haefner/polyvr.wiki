@@ -8,6 +8,7 @@
     * [Geometry](https://github.com/Victor-Haefner/polyvr/wiki/Geometry)
     * [Camera](https://github.com/Victor-Haefner/polyvr/wiki/Camera)
     * [Light](https://github.com/Victor-Haefner/polyvr/wiki/Light)
+    * [Material](https://github.com/Victor-Haefner/polyvr/wiki/Material)
     * [LOD](https://github.com/Victor-Haefner/polyvr/wiki/LOD)
 * [Import](https://github.com/Victor-Haefner/polyvr/wiki/Import)
 * [Scripting](https://github.com/Victor-Haefner/polyvr/wiki/Scripting)

@@ -14,4 +14,4 @@ Now follow instructions on how to configure a high immersive virtual reality sys
 * [Setup Ubuntu Slave](SetupSlaveUbuntu)
 * [Setup Windows Slave](SetupSlaveWindows)
 
-* [Configure Distributed Visualization System](ConfigureCluster)
+* [Configure Distributed Visualization System](Clustering)

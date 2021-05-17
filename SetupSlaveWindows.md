@@ -9,3 +9,8 @@ To setup a PolyVR/OpenSG slave on a Windows node you will need:
 The SSH Server EXE will be installed under
 
 C:\Users\MY_USER\AppData\Local\Programs\PolyVR\engine\src\cluster
+
+
+## Trouble Shooting
+
+[Windows slave issues](issuesWinSlave)

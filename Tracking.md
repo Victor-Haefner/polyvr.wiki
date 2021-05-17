@@ -3,10 +3,15 @@ PolyVR supports tracking systems and virtual reality devices using two protocols
 * DTrack - Protocol of ART, tracked bodies and devices like flysticks are supported.
 
 ### ART (DTrack)
-Port: where to expect tracking data
 
+To get tracking data just enable ART.
+You may have to configure the port to match the ART controller settings.
+The ART Controller has to be configured to send the data to your master node, IP and port.
+The system will automatically detect the devices.
 The tracked bodies, Flysticks and others are auto detected and added to the current setup.
-The ART Server has to be configured to send the data to your master node, IP and port.
+
+To connect to a ART controller, for example integrated in a SmartTrack bar, connect directly and use the IP: 192.168.0.2.
+The controller should have the IP 192.168.0.1.
 
 ### VRPN
 

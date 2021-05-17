@@ -20,7 +20,7 @@
 * [Run on HMD](HMD)
 * [Setup Ubuntu Slave](SetupSlaveUbuntu)
 * [Setup Windows Slave](SetupSlaveWindows)
-* [Configure Distributed Visualization System](ConfigureCluster)
+* [Configure Distributed Visualization System](Clustering)
 
 ### [Documentation](https://github.com/Victor-Haefner/polyvr/wiki/Documentation)
 ### [Troubleshooting](https://github.com/Victor-Haefner/polyvr/wiki/Troubleshooting)

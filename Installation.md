@@ -15,3 +15,4 @@ Now follow instructions on how to configure a high immersive virtual reality sys
 * [Setup Windows Slave](SetupSlaveWindows)
 
 * [Configure Distributed Visualization System](Clustering)
+* [Configure Tracking System](Tracking)

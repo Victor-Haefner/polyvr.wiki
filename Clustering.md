@@ -1,15 +1,21 @@
-PolyVR enables the deployment on distributed visualisation environments.
-Such a system is cluster of workstations hosting all the grafic cards needed for all the displays of the virtual environment setup.
-Typical systems are CAVEs or tiled powerwalls.
+PolyVR enables the deployment of applications on distributed visualisation environments.
+Such a system is a cluster of workstations connected over network.
+Each workstation can have one or more graphic card needed for all the displays of the virtual environment setup.
+Typical systems are CAVEs or tiled power walls.
 
 To setup your cluster environment you will need:
-* OpenSG cluster server on each node, for each grafic card
+
+* OpenSG cluster server on each node, for each graphic card
     * Install OpenSG on each node
     * A suitable server can be found in the OpenSG examples or from PolyVR 
         * src/cluster/VRServer  # the application
         * src/cluster/start slave1    # start script, pass a name for multicast
-* Configure PolyVR
+
+* Configure PolyVR, open the 'Setup' tab
+    * Add a Network Node and slave
+        * RMB > add > node
+        * RMB > add > slave
     * Add a cluster window
-        * add>window
-    * Configure how many tiles the window has, Nx/Ny
-        * for each entry (Nx*Ny), write the multicast name of the cluster server.
+        * RMB > add > window
+        * Configure how many tiles the window has, Nx/Ny
+        * for each entry (Nx*Ny), write the slave identifier, you can find it in the slave config.

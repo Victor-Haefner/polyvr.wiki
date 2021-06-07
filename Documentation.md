@@ -20,7 +20,7 @@
 * [VR.TextureRenderer](TextureRenderer)
 
 ## Advanced
-* [Baking von Texturen in PolyVR](https://github.com/Victor-Haefner/polyvr/wiki/Baking-von-Texturen-f%C3%BCr-PolyVR#baking-von-texturen-f%C3%BCr-polyvr)
+* [Baking Textures In PolyVR](https://github.com/Victor-Haefner/polyvr/wiki/Baking-von-Texturen-f%C3%BCr-PolyVR#baking-von-texturen-f%C3%BCr-polyvr)
 
 ## External documentation:
 * [PolyVR manual](https://docs.google.com/presentation/d/14kcnWVmdHrHagDRvN4sPf12eQuOxSzXrje3MuWR0ta4/edit)

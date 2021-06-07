@@ -1,4 +1,4 @@
-# Baking von Texturen für PolyVR
+# Baking Texturen for PolyVR
 
 Baking light information into a texture is useful if you want to represent light information that is not provided by the engine at runtime. 
 
@@ -52,3 +52,6 @@ By clicking on the different Output Nodes you can switch between the shader path
 ## Export
 
 Exporting the object as Collada files for PolyVR does not work for emission shaders yet. It is therefore necessary to create another material in which the new image texture is connected to a Principled BSDF colour slot before exporting the object.
+
+##Author
+Leonard Bausenwein, E-Mail: leonard.bausenwein@web.de, Github: https://github.com/CubBossa, 07.06.2021

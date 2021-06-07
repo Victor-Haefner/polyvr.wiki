@@ -7,6 +7,7 @@ In the following images you can see the comparison of the tutorial scene with an
 
 <img src="https://user-images.githubusercontent.com/38783758/120475777-15a62a00-c3aa-11eb-8392-98387eabb253.png" width="48%">
 <img src="https://user-images.githubusercontent.com/38783758/120475848-2d7dae00-c3aa-11eb-99d7-ac25ddd52262.png" width="48%">
+
 ## Scene
 
 The first step of this tutorial is a scene. It is important that each object has its own UV map. For a better representation of the light conditions i chose a room with an open wall and ceiling and placed three Suzannes in it. 

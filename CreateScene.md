@@ -62,7 +62,7 @@ This allows the user to drag and drop it with any pointing device (mouse or VR c
     g.setPickable(True)
 ```
 
-For more complex interactions with your scene take a look at [device triggered scripts](DeviceTrigger).
+For more complex interactions with your scene take a look at [device triggered scripts](Editor#trigger).
 Or you can add [animations](Animations) to your scene.
 If you are new to Application Programming we recommend continuing with the basic concepts of a [scene-graph](https://github.com/Victor-Haefner/polyvr/wiki/Scenegraph), the core data structure of your virtual scene.
 

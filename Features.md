@@ -12,4 +12,4 @@ The modules and features are clustered as follows:
 ### Miscellaneous Modules
 * [2D Widgets](CEF-feature)
 
-![](https://docs.google.com/drawings/d/1eGMH24XWO0OH5rnD7LtXNLaC_nsPgJ1evpKByzolmMI/edit)
+![](https://docs.google.com/drawings/d/e/2PACX-1vT2LGrTnRagYo-dcmR_Lzx1JqCcptQcNbpvzwUevgjcIQnyLC7hEdo-sIIxgnbYGuQglchusPUJpRXr/pub?w=960&h=720)

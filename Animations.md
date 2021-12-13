@@ -4,7 +4,7 @@ The simplest example is a path animation, where a object is translated and rotat
 ### Path Animations
 
 First define a B-Spline path, just define some poses in space.
-Then call animate on your object
+Then call animate on your object.
 
 ```
 path = VR.Path()

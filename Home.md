@@ -12,5 +12,7 @@ A structured documentation as well as a troubleshooting guide provide support.
 * [Development](https://github.com/Victor-Haefner/polyvr/wiki/Development)
 
 # Links
+
 [Institute](https://www.imi.kit.edu/)
+
 [Youtube Channel](https://www.youtube.com/channel/UCjAWBnIgHxloswxZvyoCQCQ)

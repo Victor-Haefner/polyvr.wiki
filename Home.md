@@ -11,3 +11,4 @@ A structured documentation as well as a troubleshooting guide provide support.
 * [Troubleshooting](https://github.com/Victor-Haefner/polyvr/wiki/Troubleshooting)
 * [Development](https://github.com/Victor-Haefner/polyvr/wiki/Development)
 
+[Youtube Channel](https://www.youtube.com/channel/UCjAWBnIgHxloswxZvyoCQCQ)

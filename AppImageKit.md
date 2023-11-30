@@ -15,8 +15,10 @@ this worked:
 
 ## pack everything
 
-./pack_app2.sh
+./pack_app2.sh polyvr
 
 ## Build app image
 
-appimagetool -n packages/AppDir
+one of these:
+- appimagetool -n packages/polyvr
+- appimagetool-x86_64.AppImage -n packages/polyvr

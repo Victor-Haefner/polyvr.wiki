@@ -1,8 +1,10 @@
 ## Setup your system
 
-sudo apt install libappimage-dev
+sudo apt install libfuse2
 
 https://github.com/AppImage/AppImageKit
+
+env ARCH=x86_64 bash ci/build.sh
 
 ## pack everything
 

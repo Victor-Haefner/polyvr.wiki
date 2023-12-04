@@ -21,7 +21,7 @@ this worked:
 
 one of these:
 - appimagetool -n packages/polyvr
-- appimagetool-x86_64.AppImage -n packages/polyvr
+- ./appimagetool-x86_64.AppImage -n packages/polyvr
 
 ## Test AppImage in docker
 

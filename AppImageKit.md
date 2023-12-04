@@ -23,6 +23,6 @@ one of these:
 - appimagetool -n packages/polyvr
 - appimagetool-x86_64.AppImage -n packages/polyvr
 
-## Test AppImage in a sandbox
+## Test AppImage in docker
 
-firejail --noprofile ./PolyVR-x86_64.AppImage
+docker build -t appimgbox . ; docker rm test-container ; docker run -d --device /dev/fuse --privileged --name test-container appimgbox && docker logs test-container

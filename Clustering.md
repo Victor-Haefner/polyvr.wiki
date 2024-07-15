@@ -19,3 +19,14 @@ To setup your cluster environment you will need:
         * RMB > add > window
         * Configure how many tiles the window has, Nx/Ny
         * for each entry (Nx*Ny), write the slave identifier, you can find it in the slave config.
+
+## Framelock (Linux)
+
+* Configure all X server on each Node, the goal is to make them listen on port 6000
+    * Execute xhost+ to allow the other nodes to access the X server
+    * Config file /etc/gdm3/custom.conf
+        * TODO 
+
+* Tests for debugging:
+    * `nvidia-smi` displays the graphic cards and driver version
+    * `netstat -an | grep 6000` check if there is something running on port 6000, should be the X Server deamon

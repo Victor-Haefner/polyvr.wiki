@@ -40,4 +40,5 @@ This only works with Quaddro graphic cards and G-Sync
     * `nmap -p6000 127.0.0.1` check port 6000 related stuff
     * `sudo iptables -A INPUT -p tcp --dport 6000 -j ACCEPT` opens the port 6000 in the firewall
     * `nvidia-settings -c :0 -q [gpu:0]/RefreshRate` check the nvidia screens/displays
+    * `nvidia-settings -c :0 -q REMOTE_COMPUTER:0[gpu:0]/RefreshRate` check if you can access a remote x server
     * `ps ax | grep X` shows the command the X Server was started with, check TCP related options! 

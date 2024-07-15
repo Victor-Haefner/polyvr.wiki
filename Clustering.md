@@ -26,7 +26,7 @@ This only works with Quaddro graphic cards and G-Sync
 
 * Configure all X server on each Node, the goal is to make them listen on port 6000
     * Execute `xhost+` to allow the other nodes to access the X server
-        * Make this persistent by adding it to `~/.xprofile`
+        * Make this persistent by adding it to `nano ~/.xprofile`
         * Make the file executable `chmod +x ~/.xprofile`
     * Config file `/etc/gdm3/custom.conf`
         * `[security] DisallowTCP=false`

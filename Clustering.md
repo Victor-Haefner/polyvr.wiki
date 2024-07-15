@@ -27,7 +27,8 @@ This only works with Quaddro graphic cards and G-Sync
 * Configure all X server on each Node, the goal is to make them listen on port 6000
     * Execute xhost+ to allow the other nodes to access the X server
     * Config file /etc/gdm3/custom.conf
-        * TODO 
+        * `[security] DisallowTCP=false`
+        * restart gdm `sudo systemctl restart gdm`
 
 * Tests for debugging:
     * `nvidia-smi` displays the graphic cards and driver version

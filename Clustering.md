@@ -44,3 +44,6 @@ This only works with Quaddro graphic cards and G-Sync
     * `nvidia-settings -c :0 -q [gpu:0]/RefreshRate` check the nvidia screens/displays
     * `nvidia-settings -c :0 -q REMOTE_COMPUTER:0[gpu:0]/RefreshRate` check if you can access a remote x server
     * `ps ax | grep X` shows the command the X Server was started with, check TCP related options! 
+
+* Once the X server configured follow this guide to create a framelock script:
+`https://download.nvidia.com/XFree86/Linux-x86_64/295.59/README/framelock.html`

@@ -28,10 +28,10 @@ This only works with Quaddro graphic cards and G-Sync
     * Execute xhost+ to allow the other nodes to access the X server
     * Config file /etc/gdm3/custom.conf
         * `[security] DisallowTCP=false`
-    * restart gdm `sudo systemctl restart gdm`
     * There is an issue with recent X, it doesnt start listen on tcp automatically as it used to..
         * it might in this case be necessary to "hack" it, bypassing GDM
-        * `sudo nano /usr/bin/Xorg`, just add `-listen tcp` to both commands, restart gdm, check with nmap or netstat
+        * `sudo nano /usr/bin/Xorg`, just add `-listen tcp` to both commands
+    * restart gdm `sudo systemctl restart gdm`, check with nmap or netstat
         
 
 * Tests for debugging:

@@ -36,3 +36,4 @@ This only works with Quaddro graphic cards and G-Sync
     * `netstat -an | grep 6000` check if there is something running on port 6000, should be the X Server deamon
     * `sudo iptables -A INPUT -p tcp --dport 6000 -j ACCEPT` opens the port 6000 in the firewall
     * `nvidia-settings -c :0 -q [gpu:0]/RefreshRate` check the nvidia screens/displays
+    * `ps ax | grep X` shows the command the X Server was started with, check TCP related options! 

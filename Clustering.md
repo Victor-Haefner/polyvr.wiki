@@ -32,7 +32,7 @@ This only works with Quaddro graphic cards and G-Sync
         * restart gdm `sudo systemctl restart gdm`
     * There is an issue with recent X, it doesnt start listen on tcp automatically as it used to..
         * it might in this case be necessary to "hack" it, bypassing GDM
-        * `sudo nano /etc/X11/xinit/xserverrc`, just add `-listen tcp` to the command
+        * `sudo nano /usr/bin/Xorg`, just add `-listen tcp` to both commands, restart gdm, check with nmap or netstat
         
 
 * Tests for debugging:

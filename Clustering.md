@@ -24,10 +24,11 @@ To setup your cluster environment you will need:
 
 This only works with Quaddro graphic cards and G-Sync
 
-* Configure all X server on each Node, the goal is to make them listen on port 6000
+* Configure all X server on each Node, the goal is to make them listen on port 6000, or 177?
     * Execute xhost+ to allow the other nodes to access the X server
     * Config file /etc/gdm3/custom.conf
         * `[security] DisallowTCP=false`
+        * `[xdmcp] Enable=true Port=6000`
         * restart gdm `sudo systemctl restart gdm`
 
 * Tests for debugging:

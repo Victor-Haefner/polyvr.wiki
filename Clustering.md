@@ -30,6 +30,10 @@ This only works with Quaddro graphic cards and G-Sync
         * `[security] DisallowTCP=false`
         * `[xdmcp] Enable=true Port=6000`
         * restart gdm `sudo systemctl restart gdm`
+    * There is an issue with recent X, it doesnt start listen on tcp automatically as it used to..
+        * it might in this case be necessary to "hack" it, bypassing GDM
+        * `sudo nano /etc/X11/xinit/xserverrc`, just add `-listen tcp` to the command
+        
 
 * Tests for debugging:
     * `nvidia-smi` displays the graphic cards and driver version

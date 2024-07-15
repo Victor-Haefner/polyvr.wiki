@@ -22,6 +22,8 @@ To setup your cluster environment you will need:
 
 ## Framelock (Linux)
 
+This only works with Quaddro graphic cards and G-Sync
+
 * Configure all X server on each Node, the goal is to make them listen on port 6000
     * Execute xhost+ to allow the other nodes to access the X server
     * Config file /etc/gdm3/custom.conf
@@ -30,3 +32,4 @@ To setup your cluster environment you will need:
 * Tests for debugging:
     * `nvidia-smi` displays the graphic cards and driver version
     * `netstat -an | grep 6000` check if there is something running on port 6000, should be the X Server deamon
+    * `sudo iptables -A INPUT -p tcp --dport 6000 -j ACCEPT` opens the port 6000 in the firewall

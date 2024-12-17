@@ -1,3 +1,9 @@
+### Setup
+
+- Get Google Maps API key
+- Install Blosm Blender extention
+- 
+
 ### Ressources
 
 - https://www.youtube.com/watch?v=21HG6Q6uIfw
